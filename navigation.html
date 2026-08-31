@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation Map</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Navigation Map</h1>
+      <nav>
+        <ul>
+          <li><a href="#maps">Maps</a></li>
+          <li><a href="#contact">Contact Form</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="maps">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126846.01084595696!2d3.3635289999999998!3d6.529535450000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b9228fa2a3999%3A0xd7a8324bddbba1f0!2sIkeja%2C%20Lagos!5e0!3m2!1sen!2sng!4v1787310696406!5m2!1sen!2sng"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          >A Map of Ikeja, Lagos, Nigeria</iframe
+        >
+      </section>
+      <section id="contact">
+        <h2>Contact Form</h2>
+        <form action="https://formspree.io/f/mvkpypje" method="POST">
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+          /><br /><br />
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          /><br /><br />
+          <label for="phone">Phone:</label>
+          <input
+            type="number"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number"
+            required
+          /><br /><br />
+          <label for="date">Date:</label>
+          <input type="date" id="date" name="date" required /><br /><br />
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          /><br /><br />
+          <label for="message">Message:</label><br />
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Enter your message"
+          ></textarea
+          ><br /><br />
+          <nav>
+            <button href="#submit">Submit</button><br /><br />
+            <input type="checkbox" id="agree" name="agree" />
+            <label for="agree">I agree to the terms</label>
+          </nav>
+        </form>
+        <section id="submit">
+          <form action="https://formspree.io/f/mvkpypje" method="POST">
+            <p>Choose your gender:</p>
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" />
+            <label for="female">Female</label><br /><br />
+            <input type="file" name="document" /><br /><br />
+            <label for="color">Choose a color:</label>
+            <input
+              type="color"
+              id="color"
+              name="color"
+              value="#ff0000"
+            /><br /><br />
+            <label for="range">Choose a range:</label>
+            <input
+              type="range"
+              id="range"
+              name="range"
+              min="0"
+              max="100"
+              value="50"
+            /><br /><br />
+            <label for="select">Choose an option:</label>
+            <select id="select" name="select">
+              <option value="option1">Money(50 Million)</option>
+              <option value="option2">House(50 Million)</option>
+              <option value="option3">Luxury Car(50 Million)</option>
+              <option value="option4">Land(50 Million)</option></select
+            ><br /><br />
+            <label for="car">Choose a car:</label>
+            <select id="car" name="car">
+              <optgroup label="Japanese Cars">
+                <option value="toyota">Toyota</option>
+                <option value="honda">Honda</option>
+              </optgroup>
+              <optgroup label="German Cars">
+                <option value="bmw">BMW</option>
+                <option value="mercedes">Mercedes</option>
+              </optgroup>
+            </select>
+          </form>
+        </section>
+      </section>
+    </main>
+    <footer>
+      <p>Navigation Map. All rights reserved.</p>
+      <a href="index.html">Home</a>
+      <a href="cars.html">Vehicle page</a>
+    </footer>
+  </body>
+</html>
